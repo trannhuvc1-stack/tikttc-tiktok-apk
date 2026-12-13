@@ -15,7 +15,7 @@ android.ndk = 27.3.13750724
 android.ndk_path = /usr/local/lib/android/sdk/ndk/27.3.13750724
 android.sdk_path = /usr/local/lib/android/sdk
 android.skip_update = True
-android.archs = armv7a
+android.archs = arm64-v8a
 android.allow_backup = False
 
 [buildozer]

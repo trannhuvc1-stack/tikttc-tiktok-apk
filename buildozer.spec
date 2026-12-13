@@ -12,6 +12,7 @@ android.permissions = INTERNET
 android.api = 35
 android.minapi = 23
 android.ndk = 25b
+android.build_tools_version = 35.0.0
 android.archs = armv7a
 android.allow_backup = False
 

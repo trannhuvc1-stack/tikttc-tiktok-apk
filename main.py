@@ -18,7 +18,7 @@ from kivy.uix.button import Button
 from kivy.utils import platform
 
 BASE = Path(__file__).resolve().parent
-ASSET = BASE / "assets" / "tool.py"
+ASSET = BASE / "tool.py"
 
 class TerminalOutput:
     def __init__(self, app):
@@ -100,7 +100,7 @@ class AndroidTerminalApp(App):
 
     def start_tool(self):
         if not ASSET.exists():
-            self.append_output("[LỖI] Không tìm thấy assets/tool.py\n")
+            self.append_output("[LỖI] Không tìm thấy tool.py\n")
             return
         threading.Thread(target=self.run_tool, daemon=True).start()
 

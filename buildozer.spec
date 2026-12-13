@@ -11,8 +11,10 @@ fullscreen = 0
 android.permissions = INTERNET
 android.api = 35
 android.minapi = 23
-android.ndk = 25b
-android.build_tools_version = 35.0.0
+android.ndk = 27.3.13750724
+android.ndk_path = /usr/local/lib/android/sdk/ndk/27.3.13750724
+android.sdk_path = /usr/local/lib/android/sdk
+android.skip_update = True
 android.archs = armv7a
 android.allow_backup = False
 

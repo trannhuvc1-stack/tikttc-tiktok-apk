@@ -33,6 +33,8 @@ jobs:
 
       - name: Build debug APK
         run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
+            "platform-tools" "platforms;android-35" "build-tools;35.0.0"
           python3 -m buildozer android debug
 
       - name: Upload debug APK
